@@ -10,3 +10,5 @@ preference on first visit, with a manual language toggle on each page.
 
 These static pages are published from this directory by the workflow in
 `.github/workflows/pages.yml`.
+
+For custom-domain DNS records and troubleshooting, see `GODADDY-DNS.md`.
