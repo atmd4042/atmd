@@ -4,102 +4,161 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="theme-color" content="#f7f8f5">
-	<meta name="description" content="سياسة خصوصية وشروط استخدام تطبيق اعتمد ATMD من مطور Google Play aman-dev.">
+	<meta name="description" data-description-ar="سياسة خصوصية وشروط استخدام تطبيق اعتمد ATMD من مطور Google Play aman-dev." data-description-en="Privacy policy and terms of use for the ATMD app by Google Play developer aman-dev.">
+	<meta name="robots" content="index,follow">
 	<link rel="canonical" href="https://atmd.shop/privacy.html">
-	<title>الخصوصية والشروط | aman-dev</title>
+	<title data-title-ar="الخصوصية والشروط | aman-dev" data-title-en="Privacy &amp; Terms | aman-dev">Privacy &amp; Terms | aman-dev</title>
+	<link rel="stylesheet" href="language.css">
 	<style>
 		:root{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;color:#17241f;background:#f7f8f5;font-synthesis:none;text-rendering:optimizeLegibility}
 		*{box-sizing:border-box}
 		body{margin:0;line-height:1.85}
 		a{color:#176b4d;text-underline-offset:3px}
 		.wrap{width:min(880px,calc(100% - 40px));margin:auto}
-		header{border-bottom:1px solid #e4e9e3;background:#fff}
-		nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-		.brand{font-size:22px;font-weight:850;text-decoration:none;letter-spacing:.4px}
-		nav a:last-child{font-size:14px}
-		main{padding:50px 0 70px}
+		header{position:sticky;top:0;z-index:2;border-bottom:1px solid #e4e9e3;background:#ffffffed;backdrop-filter:blur(12px)}
+		nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+		.brand{font-size:22px;font-weight:850;text-decoration:none;letter-spacing:.3px}
+		nav .links{display:flex;align-items:center;gap:14px;font-size:14px}
+		main{padding:42px 0 68px}
 		.eyebrow{color:#176b4d;font-size:13px;font-weight:750}
 		h1{font-size:clamp(30px,5vw,42px);line-height:1.3;margin:7px 0}
-		.updated{color:#68766c;font-size:14px;margin:0 0 27px}
+		h2{font-size:20px;margin:0 0 8px}
+		.updated{color:#68766c;font-size:14px;margin:0 0 24px}
 		.intro,.policy-section{background:#fff;border:1px solid #e5eae5;border-radius:15px;padding:21px 24px;margin:15px 0}
 		.intro{background:#edf3ed;color:#33483b}
-		h2{font-size:20px;margin:0 0 8px}
 		p{margin:0 0 12px}
 		p:last-child{margin-bottom:0}
-		ul{margin:7px 0;padding-right:24px}
-		li{padding-right:3px;margin:3px 0}
+		ul{margin:7px 0;padding-inline-start:24px}
+		li{margin:3px 0}
+		.policy-group+.policy-group{border-top:1px solid #e0e7e0;margin-top:38px;padding-top:29px}
 		footer{background:#17241f;color:#dce6de;padding:20px 0;font-size:13px}
-		:focus-visible{outline:3px solid #bbdb9e;outline-offset:3px}
-		@media(max-width:520px){.wrap{width:calc(100% - 28px)}main{padding-top:35px}.intro,.policy-section{padding:18px}}
+		footer a{color:#fff}
+		@media(max-width:600px){.wrap{width:calc(100% - 28px)}main{padding-top:30px}.intro,.policy-section{padding:18px}nav .links{gap:9px;font-size:13px}}
 	</style>
 </head>
 <body>
 	<header>
-		<nav class="wrap" aria-label="التنقل الرئيسي">
+		<nav class="wrap" aria-label="Site navigation">
 			<a class="brand" href="index.html">aman-dev</a>
-			<span><a href="index.html">معلومات المطور</a> · <a href="apps.html">التطبيق</a> · <a href="store.html">المتجر</a></span>
+			<div class="links">
+				<a lang="ar" href="index.html">الرئيسية</a><a lang="en" href="index.html">Home</a>
+				<a lang="ar" href="apps.html">التطبيق</a><a lang="en" href="apps.html">App</a>
+				<button class="language-toggle" type="button" data-language-toggle>English</button>
+			</div>
 		</nav>
 	</header>
-	<main class="wrap">
-		<span class="eyebrow">اعتمد (ATMD) | المطور aman-dev</span>
-		<h1 id="privacy">سياسة الخصوصية</h1>
-		<p class="updated">آخر تحديث: 10 ديسمبر 2026</p>
-		<div class="intro">
-			<p>توضح هذه السياسة كيفية تعامل تطبيق اعتمد (ATMD) وموقعه مع المعلومات الشخصية عند إنشاء حساب أو استعراض الخدمات أو إرسال طلب. نستخدم المعلومات بالقدر اللازم لتشغيل الحساب وإدارة الطلبات والتواصل مع المستخدم. إذا تغيرت وظائف التطبيق أو البيانات التي يعالجها، سنحدّث هذه السياسة والإفصاحات ذات الصلة.</p>
+	<main class="wrap" id="privacy">
+		<div lang="ar" class="policy-group">
+			<span class="eyebrow">اعتمد (ATMD) | المطور aman-dev</span>
+			<h1>سياسة الخصوصية</h1>
+			<p class="updated">آخر تحديث: 10 ديسمبر 2026</p>
+			<div class="intro"><p>توضح هذه السياسة كيفية تعامل تطبيق اعتمد (ATMD) وموقعه مع المعلومات الشخصية عند إنشاء حساب أو استعراض الخدمات أو إرسال طلب. نستخدم المعلومات بالقدر اللازم لتشغيل الحساب وإدارة الطلبات والتواصل مع المستخدم. إذا تغيرت وظائف التطبيق أو البيانات التي يعالجها، سنحدّث هذه السياسة والإفصاحات ذات الصلة.</p></div>
+			<section class="policy-section">
+				<h2>المعلومات التي نجمعها</h2>
+				<p>وفق الوظائف الحالية الموثقة، نجمع المعلومات التي يقدمها المستخدم عند إنشاء الحساب واستخدام التطبيق، وتشمل:</p>
+				<ul><li>الاسم.</li><li>عنوان البريد الإلكتروني.</li></ul>
+				<p>تُستخدم هذه المعلومات لإنشاء الحساب وإدارته، ومعالجة الطلبات ومتابعتها، والتواصل مع العميل بشأن الحساب أو طلباته.</p>
+			</section>
+			<section class="policy-section">
+				<h2>مشاركة المعلومات</h2>
+				<p>لا نبيع المعلومات الشخصية. قد نشارك الحد الأدنى اللازم من المعلومات مع مزود خدمة عند الحاجة لتنفيذ طلب المستخدم، مثل مزود الدفع أو التوصيل إذا كانت الخدمة تستخدمه. يقتصر الاستخدام على تنفيذ المهمة المطلوبة، وتخضع معالجة المزود لسياساته وشروطه. يجب أن تعكس الإفصاحات داخل التطبيق وفي Google Play أي مشاركة فعلية للبيانات.</p>
+			</section>
+			<section class="policy-section">
+				<h2>الاحتفاظ بالمعلومات وحمايتها</h2>
+				<p>نحتفظ بالمعلومات ما دامت لازمة لإدارة الحساب والطلبات والتواصل، أو للوفاء بالالتزامات النظامية. نقيّد الوصول إلى المعلومات ونستخدم تدابير حماية مناسبة، لكن لا يمكن ضمان أمان أي وسيلة نقل أو تخزين إلكترونية بصورة مطلقة.</p>
+			</section>
+			<section class="policy-section">
+				<h2>طلبات الوصول أو التصحيح أو الحذف</h2>
+				<p>لطلب الوصول إلى معلوماتك أو تصحيحها أو حذف حسابك وبياناته، راسل <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a> من بريدك المسجل، واكتب «طلب خصوصية» مع وصف طلبك. قد نتحقق من هويتك قبل التنفيذ، وقد نحتفظ ببعض السجلات عندما يلزم ذلك للوفاء بالتزامات نظامية أو لمعالجة طلب قائم.</p>
+			</section>
+			<section class="policy-section">
+				<h2>خصوصية الأطفال</h2>
+				<p>الخدمات غير مصممة خصيصاً للأطفال. إذا كنت ولي أمر وتعتقد أن طفلاً قد زودنا بمعلوماته، فتواصل معنا على البريد أعلاه لمراجعة الأمر واتخاذ الإجراء المناسب.</p>
+			</section>
+			<section class="policy-section">
+				<h2>التغييرات والتواصل</h2>
+				<p>قد نحدّث هذه السياسة عند الحاجة، وسننشر النسخة المحدثة هنا مع تاريخ آخر تحديث. للاستفسارات المتعلقة بالخصوصية أو بياناتك، تواصل مع ATMD عبر <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a>.</p>
+			</section>
+			<div class="policy-group" id="terms">
+				<span class="eyebrow">اعتمد (ATMD) | aman-dev</span>
+				<h1>الشروط والأحكام</h1>
+				<section class="policy-section">
+					<h2>استخدام التطبيق والحساب</h2>
+					<p>باستخدام التطبيق، توافق على استعماله للأغراض المشروعة ووفق المعلومات المعروضة فيه. أنت مسؤول عن دقة المعلومات التي تقدمها والمحافظة على بيانات دخولك، ويُمنع إساءة استخدام التطبيق أو تعطيل خدماته أو استخدامه بما يخالف الأنظمة المعمول بها.</p>
+				</section>
+				<section class="policy-section">
+					<h2>الخدمات والطلبات</h2>
+					<p>إرسال الطلب لا يعني قبوله أو اكتماله تلقائياً؛ وقد يتطلب معلومات إضافية أو التواصل مع فريق اعتمد. تخضع التفاصيل والتوفر وأي سعر أو شروط خاصة لما يظهر قبل إرسال الطلب أو إتمامه. قد تتغير الخدمات أو تتوقف مؤقتاً لأسباب فنية أو تشغيلية، ونسعى لمعالجة الأعطال دون ضمان توافر متواصل أو خلو الخدمة من الأخطاء.</p>
+				</section>
+				<section class="policy-section">
+					<h2>مسؤولية المطور وGoogle Play</h2>
+					<p>المطور aman-dev مسؤول عن التطبيق ووصفه وإفصاحاته، ومنها بيانات السلامة والخصوصية والأذونات والفئة العمرية عند الاقتضاء، وعن دعم المستخدمين ومتابعة طلباتهم والتحديثات. يستخدم الفريق Emergent لتطوير تطبيقات Android وGitHub لإدارة الشيفرة؛ وتُستخدم GitHub Actions للفحوص المؤتمتة المحددة ومسار التسليم والنشر، مع مراجعة الفريق لنتائج الفحوص والتغييرات قبل الإصدار. الأدوات لا تستبدل مسؤولية المطور ولا تضمن خلو التطبيق من العيوب أو قبوله. Google وحدها تدير مراجعة Google Play وقرارات القبول وإنفاذ سياساتها، واستخدام التطبيق لا يعني تأييد Google له.</p>
+				</section>
+				<section class="policy-section">
+					<h2>تغييرات الشروط</h2>
+					<p>قد نحدّث هذه الشروط عند تغيير التطبيق أو متطلبات التشغيل. تنشر النسخة السارية في هذه الصفحة مع تاريخ آخر تحديث، ولا تحد هذه الشروط من الحقوق التي لا يجوز تقييدها بموجب الأنظمة المعمول بها.</p>
+				</section>
+			</div>
 		</div>
-		<section class="policy-section">
-			<h2>المعلومات التي نجمعها</h2>
-			<p>وفق الوظائف الحالية الموثقة، نجمع المعلومات التي يقدمها المستخدم عند إنشاء الحساب واستخدام التطبيق، وتشمل:</p>
-			<ul>
-				<li>الاسم.</li>
-				<li>عنوان البريد الإلكتروني.</li>
-			</ul>
-			<p>تُستخدم هذه المعلومات لإنشاء الحساب وإدارته، ومعالجة الطلبات ومتابعتها، والتواصل مع العميل بشأن الحساب أو طلباته.</p>
-		</section>
-		<section class="policy-section">
-			<h2>مشاركة المعلومات</h2>
-			<p>لا نبيع المعلومات الشخصية. قد نشارك الحد الأدنى اللازم من المعلومات مع مزود خدمة عند الحاجة لتنفيذ طلب المستخدم، مثل مزود الدفع أو التوصيل إذا كانت الخدمة تستخدمه. يقتصر الاستخدام على تنفيذ المهمة المطلوبة، وتخضع معالجة المزود لسياساته وشروطه. يجب أن تعكس الإفصاحات داخل التطبيق وفي Google Play أي مشاركة فعلية للبيانات.</p>
-		</section>
-		<section class="policy-section">
-			<h2>الاحتفاظ بالمعلومات وحمايتها</h2>
-			<p>نحتفظ بالمعلومات ما دامت لازمة لإدارة الحساب والطلبات والتواصل، أو للوفاء بالالتزامات النظامية. نقيّد الوصول إلى المعلومات ونستخدم تدابير حماية مناسبة، لكن لا يمكن ضمان أمان أي وسيلة نقل أو تخزين إلكترونية بصورة مطلقة.</p>
-		</section>
-		<section class="policy-section">
-			<h2>طلبات الوصول أو التصحيح أو الحذف</h2>
-			<p>لطلب الوصول إلى معلوماتك أو تصحيحها أو حذف حسابك وبياناته، راسل <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a> من بريدك المسجل، واكتب «طلب خصوصية» مع وصف طلبك. قد نتحقق من هويتك قبل التنفيذ، وقد نحتفظ ببعض السجلات عندما يلزم ذلك للوفاء بالتزامات نظامية أو لمعالجة طلب قائم.</p>
-		</section>
-		<section class="policy-section">
-			<h2>خصوصية الأطفال</h2>
-			<p>الخدمات غير مصممة خصيصاً للأطفال. إذا كنت ولي أمر وتعتقد أن طفلاً قد زودنا بمعلوماته، فتواصل معنا على البريد أدناه لمراجعة الأمر واتخاذ الإجراء المناسب.</p>
-		</section>
-		<section class="policy-section">
-			<h2>التغييرات على هذه السياسة</h2>
-			<p>قد نحدّث هذه السياسة عند الحاجة. سننشر النسخة المحدثة في هذه الصفحة مع تعديل تاريخ آخر تحديث.</p>
-		</section>
-		<section class="policy-section">
-			<h2>التواصل</h2>
-			<p>لأي سؤال متعلق بهذه السياسة أو ببياناتك الشخصية، تواصل مع ATMD عبر <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a>.</p>
-		</section>
-		<hr>
-		<span class="eyebrow">اعتمد (ATMD) | aman-dev</span>
-		<h1 id="terms">الشروط والأحكام</h1>
-		<section class="policy-section">
-			<h2>استخدام التطبيق والحساب</h2>
-			<p>باستخدام التطبيق، توافق على استعماله للأغراض المشروعة ووفق المعلومات المعروضة فيه. أنت مسؤول عن دقة المعلومات التي تقدمها والمحافظة على بيانات دخولك، ويُمنع إساءة استخدام التطبيق أو تعطيل خدماته أو استخدامه بما يخالف الأنظمة المعمول بها.</p>
-		</section>
-		<section class="policy-section">
-			<h2>الخدمات والطلبات</h2>
-			<p>إرسال الطلب لا يعني قبوله أو اكتماله تلقائياً؛ وقد يتطلب معلومات إضافية أو التواصل مع فريق اعتمد. تخضع التفاصيل والتوفر وأي سعر أو شروط خاصة لما يظهر قبل إرسال الطلب أو إتمامه. قد تتغير الخدمات أو تتوقف مؤقتاً لأسباب فنية أو تشغيلية، ونسعى لمعالجة الأعطال دون ضمان توافر متواصل أو خلو الخدمة من الأخطاء.</p>
-		</section>
-		<section class="policy-section">
-			<h2>مسؤولية المطور وGoogle Play</h2>
-			<p>المطور aman-dev مسؤول عن التطبيق ووصفه وإفصاحاته، ومنها بيانات السلامة والخصوصية والأذونات والفئة العمرية عند الاقتضاء، وعن دعم المستخدمين ومتابعة طلباتهم والتحديثات. يستخدم الفريق Emergent لتطوير تطبيقات Android وGitHub لإدارة الشيفرة؛ وتُستخدم GitHub Actions للفحوص المؤتمتة المحددة ومسار التسليم والنشر، مع مراجعة الفريق لنتائج الفحوص والتغييرات قبل الإصدار. الأدوات لا تستبدل مسؤولية المطور ولا تضمن خلو التطبيق من العيوب أو قبوله. Google وحدها تدير مراجعة Google Play وقرارات القبول وإنفاذ سياساتها، واستخدام التطبيق لا يعني تأييد Google له.</p>
-		</section>
-		<section class="policy-section">
-			<h2>تغييرات الشروط</h2>
-			<p>قد نحدّث هذه الشروط عند تغيير التطبيق أو متطلبات التشغيل. تنشر النسخة السارية في هذه الصفحة مع تاريخ آخر تحديث، ولا تحد هذه الشروط من الحقوق التي لا يجوز تقييدها بموجب الأنظمة المعمول بها.</p>
-		</section>
+		<div lang="en" class="policy-group">
+			<span class="eyebrow">ATMD | Developer: aman-dev</span>
+			<h1>Privacy policy</h1>
+			<p class="updated">Last updated: December 10, 2026</p>
+			<div class="intro"><p>This policy explains how the ATMD app and website handle personal information when users create an account, browse available services, or submit a request. We use information as needed to operate accounts, manage requests, and communicate with users. We will update this policy and related disclosures if app features or data practices change.</p></div>
+			<section class="policy-section">
+				<h2>Information we collect</h2>
+				<p>Based on the documented app functionality, we collect information users provide when creating or using an account, including:</p>
+				<ul><li>Name.</li><li>Email address.</li></ul>
+				<p>We use this information to create and manage accounts, process and track requests, and communicate with users about their accounts or requests.</p>
+			</section>
+			<section class="policy-section">
+				<h2>Sharing information</h2>
+				<p>We do not sell personal information. We may share the minimum information necessary with a service provider when needed to fulfill a user request, such as a payment or delivery provider if used for that service. Providers may use the information only to perform the requested task and are subject to their own terms and policies. In-app and Google Play disclosures must reflect any actual data sharing.</p>
+			</section>
+			<section class="policy-section">
+				<h2>Data retention and security</h2>
+				<p>We retain information for as long as needed to manage accounts, requests, and communications, or to meet legal obligations. We limit access and use appropriate safeguards, but no electronic transmission or storage method can be guaranteed completely secure.</p>
+			</section>
+			<section class="policy-section">
+				<h2>Access, correction, and deletion requests</h2>
+				<p>To request access to, correction of, or deletion of your account and its data, email <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a> from your registered address with the subject “Privacy request” and describe your request. We may verify your identity before acting and may retain records where required by law or needed to resolve an existing request.</p>
+			</section>
+			<section class="policy-section">
+				<h2>Children’s privacy</h2>
+				<p>The services are not designed specifically for children. If you are a parent or guardian and believe a child has provided us with personal information, contact us at the email above so we can review and take appropriate action.</p>
+			</section>
+			<section class="policy-section">
+				<h2>Changes and contact</h2>
+				<p>We may update this policy as needed and will publish revisions here with an updated date. For privacy or personal-data questions, contact ATMD at <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a>.</p>
+			</section>
+			<div class="policy-group">
+				<span class="eyebrow">ATMD | aman-dev</span>
+				<h1>Terms and conditions</h1>
+				<section class="policy-section">
+					<h2>App and account use</h2>
+					<p>By using the app, you agree to use it lawfully and in accordance with the information presented in the app. You are responsible for providing accurate information and protecting your account credentials. You must not misuse the app, disrupt its services, or use it in violation of applicable law.</p>
+				</section>
+				<section class="policy-section">
+					<h2>Services and requests</h2>
+					<p>Submitting a request does not automatically mean it has been accepted or completed; additional information or communication with the ATMD team may be required. Service details, availability, prices, and any special terms are those shown before a request is submitted or completed. Services may change or be temporarily unavailable for technical or operational reasons. We work to address issues but do not guarantee uninterrupted or error-free service.</p>
+				</section>
+				<section class="policy-section">
+					<h2>Developer responsibility and Google Play</h2>
+					<p>aman-dev is responsible for the app, its description and disclosures, including Data safety, privacy, permissions, and age-rating information where applicable, as well as user support, request handling, and updates. The team uses Emergent for Android development and GitHub for source management; GitHub Actions runs configured project checks and supports the delivery and publishing process. The team reviews changes and check results before release. These tools do not replace the developer’s responsibilities or guarantee an error-free app or approval. Google independently reviews apps and makes Google Play decisions and policy-enforcement determinations. Use of the app does not imply Google endorsement.</p>
+				</section>
+				<section class="policy-section">
+					<h2>Changes to these terms</h2>
+					<p>We may update these terms when the app or operational requirements change. The current version and update date will be posted here. Nothing in these terms limits rights that cannot be restricted under applicable law.</p>
+				</section>
+			</div>
+		</div>
 	</main>
-	<footer><div class="wrap">© 2026 aman-dev / ATMD. <a href="index.html">معلومات المطور</a> · <a href="apps.html">التطبيق</a> · <a href="store.html">المتجر</a></div></footer>
+	<footer>
+		<div class="wrap">
+			<span lang="ar">© 2026 aman-dev / ATMD · <a href="index.html">معلومات المطور</a> · <a href="apps.html">التطبيق</a> · <a href="store.html">المتجر</a></span>
+			<span lang="en">© 2026 aman-dev / ATMD · <a href="index.html">Developer information</a> · <a href="apps.html">App</a> · <a href="store.html">Store</a></span>
+		</div>
+	</footer>
+	<script src="language.js"></script>
 </body>
 </html>

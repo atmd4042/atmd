@@ -1,0 +1,25 @@
+html:not([data-language="en"]) body [lang="en"],
+html[data-language="en"] body [lang="ar"] {
+	display: none !important;
+}
+
+.language-toggle {
+	border: 1px solid #d5dfd7;
+	border-radius: 9px;
+	background: #fff;
+	color: #176b4d;
+	padding: 7px 11px;
+	font: inherit;
+	font-size: 13px;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.language-toggle:hover {
+	background: #edf3ed;
+}
+
+.language-toggle:focus-visible {
+	outline: 3px solid #bbdb9e;
+	outline-offset: 3px;
+}

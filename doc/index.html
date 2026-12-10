@@ -4,16 +4,17 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="theme-color" content="#f7f8f5">
-	<meta name="description" content="المعلومات الرسمية لمطور aman-dev، وتطبيق اعتمد ATMD، ومنهجية التطوير ودعم المستخدمين وسياسات الخصوصية.">
+	<meta name="description" data-description-ar="المعلومات الرسمية لمطور aman-dev، وتطبيق اعتمد ATMD، ومنهجية التطوير ودعم المستخدمين وسياسات الخصوصية." data-description-en="Official information about aman-dev, the ATMD Android app, development experience, user support, and privacy policies.">
 	<meta name="robots" content="index,follow">
 	<link rel="canonical" href="https://atmd.shop/">
 	<meta property="og:type" content="website">
 	<meta property="og:locale" content="ar_SA">
 	<meta property="og:site_name" content="aman-dev">
 	<meta property="og:title" content="aman-dev | معلومات المطور وتطبيق اعتمد">
-	<meta property="og:description" content="مرجع المستخدم ومراجع Google Play لمطور aman-dev وتطبيق اعتمد ATMD.">
+	<meta property="og:description" data-description-ar="معلومات لمستخدمي ومراجعي Google Play عن aman-dev وتطبيق اعتمد ATMD." data-description-en="Information for Google Play users and reviewers about aman-dev and the ATMD app.">
 	<meta property="og:url" content="https://atmd.shop/">
-	<title>aman-dev | معلومات المطور وتطبيق اعتمد</title>
+	<title data-title-ar="aman-dev | معلومات المطور وتطبيق اعتمد" data-title-en="aman-dev | Developer and ATMD App">aman-dev | Developer and ATMD App</title>
+	<link rel="stylesheet" href="language.css">
 	<style>
 		:root{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;color:#17241f;background:#f7f8f5;font-synthesis:none;text-rendering:optimizeLegibility}
 		*{box-sizing:border-box}
@@ -67,69 +68,96 @@
 		<nav class="wrap" aria-label="التنقل الرئيسي">
 			<a class="brand" href="index.html">aman-dev</a>
 			<ul>
-				<li><a href="apps.html">التطبيق</a></li>
-				<li><a href="privacy.html">الخصوصية والشروط</a></li>
-				<li><a href="store.html">المتجر</a></li>
+				<li><a lang="ar" href="apps.html">التطبيق</a><a lang="en" href="apps.html">App</a></li>
+				<li><a lang="ar" href="privacy.html">الخصوصية والشروط</a><a lang="en" href="privacy.html">Privacy &amp; Terms</a></li>
+				<li><a lang="ar" href="store.html">المتجر</a><a lang="en" href="store.html">Store</a></li>
+				<li><button class="language-toggle" type="button" data-language-toggle>English</button></li>
 			</ul>
 		</nav>
 	</header>
 	<main>
 		<section class="wrap hero">
 			<div>
-				<span class="eyebrow">Google Play developer · aman-dev</span>
-				<h1>تطوير Android<br><span>بمسؤولية وشفافية.</span></h1>
-				<p>هذه الصفحة مرجع موحد للتعريف بالمطور aman-dev وتطبيق اعتمد (ATMD)، وكيفية تطوير التطبيق وفحصه ودعمه. وهي موجهة للمستخدمين ولمراجعي Google Play.</p>
+				<span class="eyebrow" lang="ar">مطور Google Play · aman-dev</span>
+				<span class="eyebrow" lang="en">Google Play developer · aman-dev</span>
+				<h1 lang="ar">تطوير Android<br><span>بمسؤولية وشفافية.</span></h1>
+				<h1 lang="en">Android development<br><span>with accountability.</span></h1>
+				<p lang="ar">هذه الصفحة مرجع موحد للتعريف بالمطور aman-dev وتطبيق اعتمد (ATMD)، وخبرته في تطوير Android ومنهجية الإصدار والدعم. وهي موجهة للمستخدمين ولمراجعي Google Play.</p>
+				<p lang="en">This site is the central reference for the aman-dev developer profile, the ATMD Android app, development experience, release practices, and user support. It is intended for users and Google Play reviewers.</p>
 				<div class="actions">
-					<a class="button primary" href="apps.html">معلومات التطبيق</a>
-					<a class="button secondary" href="privacy.html">السياسات والخصوصية</a>
+					<a class="button primary" lang="ar" href="apps.html">معلومات التطبيق</a>
+					<a class="button primary" lang="en" href="apps.html">App information</a>
+					<a class="button secondary" lang="ar" href="privacy.html">السياسات والخصوصية</a>
+					<a class="button secondary" lang="en" href="privacy.html">Privacy &amp; terms</a>
 				</div>
 			</div>
-			<aside class="profile" aria-label="بيانات المطور">
+			<aside class="profile" lang="ar" aria-label="بيانات المطور">
 				<small>اسم المطور في Google Play</small>
 				<strong>aman-dev</strong>
 				<p>التطبيق الموثق في هذا الموقع: اعتمد (ATMD). يوضح وصف التطبيق وظائفه، وتشرح صفحة السياسات الخصوصية وشروط الاستخدام.</p>
 				<a href="apps.html">عرض ملف التطبيق ←</a>
 			</aside>
+			<aside class="profile" lang="en" aria-label="Developer information">
+				<small>Google Play developer name</small>
+				<strong>aman-dev</strong>
+				<p>The app documented on this site is ATMD. Its app page describes its functions, while the policy page explains privacy practices and terms of use.</p>
+				<a href="apps.html">View app profile →</a>
+			</aside>
 		</section>
 		<section class="wrap cards" aria-label="منهجية التطوير والمسؤولية">
 			<article class="card">
-				<h2>تطوير التطبيق</h2>
-				<p>نستخدم منصة Emergent لتطوير تطبيقات Android، ونحفظ تغييرات المشروع وندير مراجعتها عبر مستودعات GitHub.</p>
+				<h2 lang="ar">تطوير التطبيق</h2>
+				<h2 lang="en">App development</h2>
+				<p lang="ar">نستخدم منصة Emergent لتطوير تطبيقات Android، ونحفظ تغييرات المشروع وندير مراجعتها عبر مستودعات GitHub.</p>
+				<p lang="en">We use the Emergent cloud app builder to develop Android apps and use GitHub repositories to manage and review project changes.</p>
 			</article>
 			<article class="card">
-				<h2>الفحص والإصدار</h2>
-				<p>تنفذ GitHub Actions الفحوص المؤتمتة المحددة للمشروع. يراجع فريق التطوير نتائج الفحوص والإصدار وإفصاحاته قبل التسليم والنشر.</p>
+				<h2 lang="ar">الفحص والإصدار</h2>
+				<h2 lang="en">Checks and releases</h2>
+				<p lang="ar">تنفذ GitHub Actions الفحوص المؤتمتة المحددة للمشروع. يراجع فريق التطوير نتائج الفحوص والإصدار وإفصاحاته قبل التسليم والنشر.</p>
+				<p lang="en">GitHub Actions runs the checks configured for the project. The development team reviews the results, release changes, and app disclosures before delivery and publication.</p>
 			</article>
 			<article class="card">
-				<h2>المساءلة والدعم</h2>
-				<p>يتحمل المطور مسؤولية بيانات التطبيق ودقة الوصف والخصوصية والدعم والتحديثات. أدوات البناء لا تمثل Google ولا تضمن قبول التطبيق.</p>
+				<h2 lang="ar">المساءلة والدعم</h2>
+				<h2 lang="en">Accountability and support</h2>
+				<p lang="ar">يتحمل المطور مسؤولية بيانات التطبيق ودقة الوصف والخصوصية والدعم والتحديثات. أدوات البناء لا تمثل Google ولا تضمن قبول التطبيق.</p>
+				<p lang="en">The developer is responsible for app information, accurate descriptions, privacy disclosures, support, and updates. Development tools do not represent Google or guarantee approval.</p>
 			</article>
 		</section>
-		<section class="about">
+		<section class="about" aria-label="الخبرة ونهج العمل">
 			<div class="wrap">
-				<h2>الخبرة ونهج العمل</h2>
-				<p>يركز فريق aman-dev على تطوير تطبيقات Android وإدارة دورة إصدارها: تحديد الوظائف، تنفيذ التغييرات عبر Emergent، حفظ التعديلات في GitHub، تشغيل الفحوص المتاحة عبر GitHub Actions، ثم مراجعة النسخة وإفصاحاتها والاستجابة لملاحظات المستخدمين. تُجهّز معلومات التطبيق ومتطلبات النشر وتُتابع المراجعات عبر Play Console. يعرّف هذا الموقع بالتطبيق الموثق حالياً ولا يدّعي تطبيقات منشورة أخرى أو اعتماداً مسبقاً من Google.</p>
-				<div class="english" lang="en" dir="ltr">
-					<h2>For Google Play reviewers</h2>
-					<p>aman-dev develops Android applications using Emergent and manages source changes through GitHub. GitHub Actions runs the project's configured checks; the developer reviews release changes and app disclosures before submission. The developer is responsible for app content, Data safety and privacy disclosures, permissions, user support, and updates. Automated checks and development platforms do not guarantee policy compliance or approval. Google independently reviews apps and makes all Google Play decisions. This site describes ATMD and does not claim other unverified published apps or prior Google approval.</p>
-				</div>
+				<h2 lang="ar">الخبرة العملية وGoogle Play Console</h2>
+				<p lang="ar">لدي خبرة عملية في تطوير تطبيقات Android وإدارتها باستخدام أدوات تطوير حديثة ومنصات بناء تطبيقات سحابية. خلال الفترة الماضية عملت على بناء تطبيق Android خدمي، شمل تصميم واجهة المستخدم، ودمج بوابة دفع، وإدارة قاعدة بيانات خلفية.</p>
+				<p lang="ar">أما Google Play Console، فأنا ملم بدورة تقديم التطبيقات، بما في ذلك إعداد صفحات المتجر، وإدارة الإصدارات ومسارات الاختبار الداخلي والمغلق، والتعامل مع مفاتيح توقيع التطبيق، والتحقق من الامتثال لسياسات برنامج مطوري Google Play، خصوصاً خصوصية بيانات المستخدم وإرشادات المحتوى.</p>
+				<p lang="ar">تُدار التغييرات عبر GitHub، وتشغّل GitHub Actions الفحوص المحددة للمشروع. يراجع المطور التغييرات والإفصاحات قبل التسليم. تبقى مسؤولية الامتثال والدعم والتحديثات على المطور، بينما تتخذ Google قرارات المراجعة والقبول. لا يضمن استخدام أدوات التطوير اجتياز المراجعة.</p>
+				<h2 lang="en">Hands-on experience and Google Play Console</h2>
+				<p lang="en">I have hands-on experience developing and managing Android applications using modern development tools and cloud-based app builders. Over the past period, I have worked on building a service-oriented Android application covering user interface design, payment gateway integration, and backend database management.</p>
+				<p lang="en">Regarding Google Play Console, I am familiar with the app submission lifecycle, including configuring store listings, managing app releases (internal and closed testing tracks), handling app signing keys, and ensuring compliance with Google Play Developer Program Policies, especially regarding user data privacy and content guidelines.</p>
+				<p lang="en">Project changes are managed through GitHub, and GitHub Actions runs the checks configured for the project. The developer reviews changes and disclosures before delivery. The developer remains responsible for policy compliance, user support, and updates; Google makes the review and approval decisions. Development tools do not guarantee review outcomes.</p>
 			</div>
 		</section>
 		<section class="wrap contact">
-			<h2>معلومات التطبيق والمتجر</h2>
-			<p>راجع وصف التطبيق أو انتقل إلى المتجر الحالي. صفحات التطبيق والخصوصية متاحة مباشرة من هذا الموقع.</p>
+			<h2 lang="ar">معلومات التطبيق والمتجر</h2>
+			<h2 lang="en">App and store</h2>
+			<p lang="ar">راجع وصف التطبيق أو انتقل إلى المتجر الرسمي. صفحات التطبيق والخصوصية متاحة مباشرة من هذا الموقع.</p>
+			<p lang="en">Read the app description or visit the official store. App details and privacy information are available directly from this site.</p>
 			<div class="actions">
-				<a class="button primary" href="apps.html">وصف اعتمد (ATMD)</a>
-				<a class="button secondary" href="store.html">زيارة متجر اعتمد</a>
+				<a class="button primary" lang="ar" href="apps.html">وصف اعتمد (ATMD)</a>
+				<a class="button primary" lang="en" href="apps.html">ATMD app details</a>
+				<a class="button secondary" lang="ar" href="store.html">زيارة متجر اعتمد</a>
+				<a class="button secondary" lang="en" href="store.html">Visit ATMD store</a>
 			</div>
-			<p style="margin-top:20px">للدعم وطلبات الخصوصية: <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a></p>
+			<p lang="ar" style="margin-top:20px">للدعم وطلبات الخصوصية: <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a></p>
+			<p lang="en" style="margin-top:20px">For support and privacy requests: <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a></p>
 		</section>
 	</main>
 	<footer>
 		<div class="wrap footer-inner">
 			<small>© 2026 aman-dev / ATMD</small>
-			<span><a href="apps.html">التطبيق</a> · <a href="privacy.html">الخصوصية والشروط</a> · <a href="store.html">المتجر</a></span>
+			<span lang="ar"><a href="apps.html">التطبيق</a> · <a href="privacy.html">الخصوصية والشروط</a> · <a href="store.html">المتجر</a></span>
+			<span lang="en"><a href="apps.html">App</a> · <a href="privacy.html">Privacy &amp; Terms</a> · <a href="store.html">Store</a></span>
 		</div>
 	</footer>
+	<script src="language.js"></script>
 </body>
 </html>

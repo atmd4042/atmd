@@ -4,24 +4,25 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="theme-color" content="#f7f8f5">
-	<meta name="description" content="متجر اعتمد الإلكتروني لاستعراض الخدمات وإرسال الطلبات ومتابعتها.">
+	<meta name="description" data-description-ar="متجر اعتمد الإلكتروني لاستعراض الخدمات وإرسال الطلبات ومتابعتها." data-description-en="Browse ATMD services, submit requests, and follow their progress in the official store.">
 	<meta name="robots" content="index,follow,max-image-preview:large">
 	<link rel="canonical" href="https://atmd.shop/store.html">
 	<meta property="og:type" content="website">
 	<meta property="og:locale" content="ar_SA">
 	<meta property="og:site_name" content="اعتمد">
 	<meta property="og:title" content="اعتمد | المتجر والخدمات الإلكترونية">
-	<meta property="og:description" content="استعرض الخدمات وأرسل الطلبات وتابعها عبر منصة اعتمد.">
+	<meta property="og:description" data-description-ar="استعرض الخدمات وأرسل الطلبات وتابعها عبر منصة اعتمد." data-description-en="Browse ATMD services, submit requests, and follow their progress.">
 	<meta property="og:url" content="https://atmd.shop/store.html">
-	<title>اعتمد | المتجر والخدمات الإلكترونية</title>
+	<title data-title-ar="اعتمد | المتجر والخدمات الإلكترونية" data-title-en="ATMD | Online services and store">ATMD | Online services and store</title>
+	<link rel="stylesheet" href="language.css">
 	<script type="application/ld+json">
 	{
 		"@context": "https://schema.org",
 		"@type": "WebSite",
 		"name": "اعتمد",
 		"alternateName": "ATMD",
-		"url": "https://atmd.shop/",
-		"inLanguage": "ar"
+		"url": "https://atmd.shop/store.html",
+		"inLanguage": ["ar", "en"]
 	}
 	</script>
 	<style>
@@ -76,22 +77,24 @@
 		<nav class="wrap" aria-label="التنقل الرئيسي">
 			<a class="brand" href="index.html" aria-label="aman-dev - الصفحة الرئيسية">aman-dev</a>
 			<ul>
-				<li><a href="apps.html">التطبيق</a></li>
-				<li><a href="#about">عن اعتمد</a></li>
-				<li><a href="#contact">تواصل معنا</a></li>
-				<li><a href="privacy.html">الخصوصية</a></li>
+				<li><a lang="ar" href="apps.html">التطبيق</a><a lang="en" href="apps.html">App</a></li>
+				<li><a lang="ar" href="#about-ar">عن اعتمد</a><a lang="en" href="#about-en">About ATMD</a></li>
+				<li><a lang="ar" href="#contact-ar">تواصل معنا</a><a lang="en" href="#contact-en">Contact</a></li>
+				<li><a lang="ar" href="privacy.html">الخصوصية</a><a lang="en" href="privacy.html">Privacy</a></li>
+				<li><button class="language-toggle" type="button" data-language-toggle>English</button></li>
 			</ul>
 		</nav>
 	</header>
 	<main id="home">
+		<div lang="ar">
 		<div class="wrap hero">
 			<div>
 				<span class="eyebrow">اعتمد | مكتبك الإلكتروني</span>
 				<h1>خدماتك أقرب،<br><span>ومعاملاتك أوضح.</span></h1>
 				<p>اعتمد منصة إلكترونية تساعدك على استعراض الخدمات وإرسال الطلبات ومتابعة معاملتك من مكان واحد.</p>
 				<div class="actions">
-					<a class="button primary" href="#contact">تواصل مع اعتمد</a>
-					<a class="button secondary" href="#about">تعرّف على اعتمد</a>
+					<a class="button primary" href="#contact-ar">تواصل مع اعتمد</a>
+					<a class="button secondary" href="#about-ar">تعرّف على اعتمد</a>
 				</div>
 			</div>
 			<div class="art" aria-hidden="true">
@@ -103,23 +106,59 @@
 			<article class="benefit"><b>إرسال الطلبات</b><p>قدّم طلبك وتابع تحديثاته عبر حسابك.</p></article>
 			<article class="benefit"><b>متابعة أوضح</b><p>اجمع معلومات طلباتك وتواصل مع فريق اعتمد من مكان واحد.</p></article>
 		</section>
-		<section class="about" id="about">
+		<section class="about" id="about-ar">
 			<div class="wrap">
 				<h2>ما هي منصة اعتمد؟</h2>
 				<p>اعتمد مكتب إلكتروني للخدمات وإدارة المعاملات. تتيح المنصة استعراض الخدمات المتاحة وإرسال الطلبات ومتابعتها. قد تتطلب بعض الخدمات إعداد الحساب أو التواصل مع فريق اعتمد لإكمال الإجراءات.</p>
 			</div>
 		</section>
-		<section class="contact wrap" id="contact">
+		<section class="contact wrap" id="contact-ar">
 			<h2>هل لديك سؤال؟</h2>
 			<p>للاستفسارات المتعلقة بالخدمات أو الحساب أو الطلبات، تواصل مع فريق اعتمد.</p>
 			<a class="button primary" href="mailto:atmd4042@gmail.com">راسلنا: atmd4042@gmail.com</a>
 		</section>
+		</div>
+		<div lang="en">
+			<div class="wrap hero">
+				<div>
+					<span class="eyebrow">ATMD | your online service desk</span>
+					<h1>Services made simpler,<br><span>requests made clearer.</span></h1>
+					<p>ATMD is an online platform for discovering available services, submitting requests, and following their progress in one place.</p>
+					<div class="actions">
+						<a class="button primary" href="#contact-en">Contact ATMD</a>
+						<a class="button secondary" href="#about-en">About the platform</a>
+					</div>
+				</div>
+				<div class="art" aria-hidden="true">
+					<div class="digital-card"><span>Your online service desk</span><strong>ATMD<br>Services in one place</strong><b>✓</b></div>
+				</div>
+			</div>
+			<section class="wrap benefits" aria-label="ATMD services">
+				<article class="benefit"><b>Browse services</b><p>Explore available services and their details on ATMD.</p></article>
+				<article class="benefit"><b>Submit requests</b><p>Send a request and follow its updates through your account.</p></article>
+				<article class="benefit"><b>Clearer follow-up</b><p>Keep request information together and contact the ATMD team.</p></article>
+			</section>
+			<section class="about" id="about-en">
+				<div class="wrap">
+					<h2>About ATMD</h2>
+					<p>ATMD is an online service and request-management platform. Users can browse available services, submit requests, and follow their progress. Some services may require account setup or follow-up with the ATMD team to complete the process.</p>
+				</div>
+			</section>
+			<section class="contact wrap" id="contact-en">
+				<h2>Need help?</h2>
+				<p>For questions about services, your account, or a request, contact the ATMD team.</p>
+				<a class="button primary" href="mailto:atmd4042@gmail.com">Email: atmd4042@gmail.com</a>
+			</section>
+		</div>
 	</main>
 	<footer>
 		<div class="wrap footer-inner">
-			<small>© <span id="year">2026</span> اعتمد. جميع الحقوق محفوظة.</small>
-			<span><a href="index.html">معلومات المطور</a> · <a href="apps.html">التطبيق</a> · <a href="privacy.html">السياسات</a></span>
+			<small lang="ar">© <span>2026</span> اعتمد. جميع الحقوق محفوظة.</small>
+			<small lang="en">© <span>2026</span> ATMD. All rights reserved.</small>
+			<span lang="ar"><a href="index.html">معلومات المطور</a> · <a href="apps.html">التطبيق</a> · <a href="privacy.html">السياسات</a></span>
+			<span lang="en"><a href="index.html">Developer information</a> · <a href="apps.html">App</a> · <a href="privacy.html">Policies</a></span>
 		</div>
 	</footer>
+	<script src="language.js"></script>
 </body>
 </html>

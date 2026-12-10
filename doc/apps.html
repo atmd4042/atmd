@@ -4,20 +4,21 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="theme-color" content="#f7f8f5">
-	<meta name="description" content="الوظائف ومعلومات البيانات والدعم لتطبيق اعتمد ATMD من مطور Google Play aman-dev.">
+	<meta name="description" data-description-ar="الوظائف ومعلومات البيانات والدعم لتطبيق اعتمد ATMD من مطور Google Play aman-dev." data-description-en="Functions, data practices, and support information for the ATMD app by Google Play developer aman-dev.">
 	<meta name="robots" content="index,follow">
 	<link rel="canonical" href="https://atmd.shop/apps.html">
-	<title>اعتمد ATMD | معلومات التطبيق | aman-dev</title>
+	<title data-title-ar="اعتمد ATMD | معلومات التطبيق | aman-dev" data-title-en="ATMD | App information | aman-dev">ATMD | App information | aman-dev</title>
+	<link rel="stylesheet" href="language.css">
 	<style>
 		:root{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;color:#17241f;background:#f7f8f5}
 		*{box-sizing:border-box}
 		body{margin:0;line-height:1.8}
 		a{color:#176b4d;text-underline-offset:3px}
 		.wrap{width:min(900px,calc(100% - 40px));margin:auto}
-		header{border-bottom:1px solid #e4e9e3;background:#fff}
-		nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+		header{position:sticky;top:0;z-index:2;border-bottom:1px solid #e4e9e3;background:#ffffffed;backdrop-filter:blur(12px)}
+		nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
 		.brand{font-size:22px;font-weight:850;text-decoration:none}
-		nav div{display:flex;gap:18px;font-size:14px}
+		nav .links{display:flex;align-items:center;gap:14px;font-size:14px}
 		main{padding:46px 0 68px}
 		.eyebrow{color:#176b4d;font-size:13px;font-weight:750}
 		h1{font-size:clamp(32px,5vw,44px);line-height:1.3;margin:7px 0 10px}
@@ -27,47 +28,79 @@
 		h2{font-size:20px;margin:0 0 8px}
 		p{margin:0 0 11px}
 		p:last-child{margin-bottom:0}
-		ul{margin:6px 0;padding-right:24px}
+		ul{margin:6px 0;padding-inline-start:24px}
 		li{margin:5px 0}
 		footer{background:#17241f;color:#eaf0eb;padding:20px 0;font-size:13px}
 		footer a{color:#fff}
-		@media(max-width:520px){.wrap{width:calc(100% - 28px)}main{padding-top:34px}.panel{padding:18px}nav div{gap:10px}}
+		@media(max-width:600px){.wrap{width:calc(100% - 28px)}main{padding-top:34px}.panel{padding:18px}nav .links{gap:9px;font-size:13px}}
 	</style>
 </head>
 <body>
 	<header>
-		<nav class="wrap" aria-label="التنقل الرئيسي">
+		<nav class="wrap" aria-label="Site navigation">
 			<a class="brand" href="index.html">aman-dev</a>
-			<div><a href="index.html">الرئيسية</a><a href="privacy.html">السياسات</a><a href="store.html">المتجر</a></div>
+			<div class="links">
+				<a lang="ar" href="index.html">الرئيسية</a><a lang="en" href="index.html">Home</a>
+				<a lang="ar" href="privacy.html">السياسات</a><a lang="en" href="privacy.html">Policies</a>
+				<a lang="ar" href="store.html">المتجر</a><a lang="en" href="store.html">Store</a>
+				<button class="language-toggle" type="button" data-language-toggle>English</button>
+			</div>
 		</nav>
 	</header>
 	<main class="wrap">
-		<span class="eyebrow">تطبيق Android · المطور aman-dev</span>
-		<h1>اعتمد (ATMD)</h1>
-		<p class="lead">منصة إلكترونية لاستعراض الخدمات المتاحة وإرسال الطلبات ومتابعتها والتواصل مع فريق اعتمد من مكان واحد.</p>
-		<section class="panel highlight">
-			<h2>ما الذي يقدمه التطبيق؟</h2>
-			<p>يساعد تطبيق اعتمد المستخدم على التعرف على الخدمات التي يوفرها المتجر، وإرسال طلب متعلق بخدمة، ومتابعة تحديثات الطلب عبر حسابه. قد تتطلب بعض الخدمات إعداد الحساب أو التواصل مع فريق اعتمد لإكمال الإجراءات. تختلف التفاصيل والتوفر بحسب الخدمة المعروضة داخل التطبيق.</p>
-		</section>
-		<section class="panel">
-			<h2>الوظائف الرئيسية</h2>
-			<ul>
-				<li>استعراض الخدمات ومعلوماتها.</li>
-				<li>إنشاء حساب أو استخدام الحساب لإرسال الطلبات.</li>
-				<li>متابعة الطلبات وتحديثاتها والتواصل مع فريق اعتمد عند الحاجة.</li>
-			</ul>
-			<p>التطبيق خدمة تجارية مستقلة، وليس تطبيقاً حكومياً ولا تابعاً إلى Google.</p>
-		</section>
-		<section class="panel">
-			<h2>البيانات والخصوصية</h2>
-			<p>وفق سياسة الخصوصية المنشورة، قد يجمع التطبيق الاسم والبريد الإلكتروني اللذين يقدمهما المستخدم لإدارة الحساب والطلبات والتواصل بشأنها. قد تُشارك معلومات لازمة مع مزود خدمة عند الحاجة لتنفيذ طلب المستخدم. للاطلاع على التفاصيل وطلب الوصول إلى البيانات أو تصحيحها أو حذفها، راجع <a href="privacy.html">سياسة الخصوصية</a> أو راسل <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a>.</p>
-			<p>ينبغي أن تطابق إفصاحات Data safety والأذونات في Google Play سلوك النسخة المنشورة فعلياً ومزوديها.</p>
-		</section>
-		<section class="panel">
-			<h2>المطور والدعم</h2>
-			<p>اسم المطور في Google Play: <strong>aman-dev</strong>. للاستفسارات والدعم وطلبات الخصوصية: <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a>.</p>
-		</section>
+		<div lang="ar">
+			<span class="eyebrow">تطبيق Android · المطور aman-dev</span>
+			<h1>اعتمد (ATMD)</h1>
+			<p class="lead">تطبيق خدمي يساعد المستخدم على استعراض الخدمات المتاحة وإرسال الطلبات ومتابعتها والتواصل مع فريق اعتمد من مكان واحد.</p>
+			<section class="panel highlight">
+				<h2>ما الذي يقدمه التطبيق؟</h2>
+				<p>يساعد تطبيق اعتمد المستخدم على التعرف على الخدمات التي يوفرها المتجر، وإرسال طلب متعلق بخدمة، ومتابعة تحديثات الطلب عبر حسابه. قد تتطلب بعض الخدمات إعداد الحساب أو التواصل مع فريق اعتمد لإكمال الإجراءات. تختلف التفاصيل والتوفر بحسب الخدمة المعروضة داخل التطبيق.</p>
+			</section>
+			<section class="panel">
+				<h2>الوظائف الرئيسية</h2>
+				<ul><li>استعراض الخدمات ومعلوماتها.</li><li>إنشاء حساب أو استخدام الحساب لإرسال الطلبات.</li><li>متابعة الطلبات وتحديثاتها والتواصل مع فريق اعتمد عند الحاجة.</li></ul>
+				<p>التطبيق خدمة تجارية مستقلة، وليس تطبيقاً حكومياً ولا تابعاً إلى Google.</p>
+			</section>
+			<section class="panel">
+				<h2>البيانات والخصوصية</h2>
+				<p>وفق سياسة الخصوصية المنشورة، قد يجمع التطبيق الاسم والبريد الإلكتروني اللذين يقدمهما المستخدم لإدارة الحساب والطلبات والتواصل بشأنها. قد تُشارك معلومات لازمة مع مزود خدمة عند الحاجة لتنفيذ طلب المستخدم. للاطلاع على التفاصيل وطلب الوصول إلى البيانات أو تصحيحها أو حذفها، راجع <a href="privacy.html">سياسة الخصوصية</a> أو راسل <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a>.</p>
+				<p>ينبغي أن تطابق إفصاحات Data safety والأذونات في Google Play سلوك النسخة المنشورة فعلياً ومزوديها.</p>
+			</section>
+			<section class="panel">
+				<h2>المطور والدعم</h2>
+				<p>اسم المطور في Google Play: <strong>aman-dev</strong>. للاستفسارات والدعم وطلبات الخصوصية: <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a>.</p>
+			</section>
+		</div>
+		<div lang="en">
+			<span class="eyebrow">Android app · Developer: aman-dev</span>
+			<h1>ATMD</h1>
+			<p class="lead">A service-oriented app that helps users browse available services, submit and track requests, and contact the ATMD team in one place.</p>
+			<section class="panel highlight">
+				<h2>What the app does</h2>
+				<p>ATMD helps users explore services offered through the store, submit a service request, and follow request updates through their account. Some services may require account setup or follow-up with the ATMD team. Details and availability depend on the service shown in the app.</p>
+			</section>
+			<section class="panel">
+				<h2>Main functions</h2>
+				<ul><li>Browse available services and their information.</li><li>Create or use an account to submit requests.</li><li>Track requests and updates, and contact the ATMD team when needed.</li></ul>
+				<p>The app is an independent commercial service. It is not a government app and is not affiliated with Google.</p>
+			</section>
+			<section class="panel">
+				<h2>Data and privacy</h2>
+				<p>As described in the published privacy policy, the app may collect the name and email address users provide to manage accounts and requests and communicate about them. Information necessary to fulfill a user request may be shared with a service provider when needed. For details or to request access, correction, or deletion, read the <a href="privacy.html">privacy policy</a> or email <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a>.</p>
+				<p>Google Play Data safety and permission disclosures should match the actual behavior and service providers of the published app.</p>
+			</section>
+			<section class="panel">
+				<h2>Developer and support</h2>
+				<p>Google Play developer name: <strong>aman-dev</strong>. For questions, support, or privacy requests, email <a href="mailto:atmd4042@gmail.com">atmd4042@gmail.com</a>.</p>
+			</section>
+		</div>
 	</main>
-	<footer><div class="wrap">© 2026 aman-dev / ATMD · <a href="index.html">الرئيسية</a> · <a href="privacy.html">الخصوصية والشروط</a> · <a href="store.html">المتجر</a></div></footer>
+	<footer>
+		<div class="wrap">
+			<span lang="ar">© 2026 aman-dev / ATMD · <a href="index.html">معلومات المطور</a> · <a href="privacy.html">الخصوصية والشروط</a> · <a href="store.html">المتجر</a></span>
+			<span lang="en">© 2026 aman-dev / ATMD · <a href="index.html">Developer information</a> · <a href="privacy.html">Privacy &amp; terms</a> · <a href="store.html">Store</a></span>
+		</div>
+	</footer>
+	<script src="language.js"></script>
 </body>
 </html>
